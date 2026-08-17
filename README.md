@@ -1,6 +1,6 @@
 ## Eu sou João Pontes👋
 Landing Page
-
+ 
 Objetivo do Projeto:
 O projeto consiste em uma landing page desenvolvida para apresentar o conceito de um aplicativo interativo voltado à área de treinos físicos. A proposta central do aplicativo é oferecer aos assinantes treinos atualizados de forma contínua, direcionados às suas maiores fraquezas físicas, além de avaliações mensais realizadas por nutricionistas vinculados à plataforma.
 
@@ -13,7 +13,6 @@ Tecnologias Utilizadas:
 - CSS — estilização e layout visual
 - JavaScript — em fase inicial de aprendizado, aplicado a interações básicas da página
 
-Aprendizados
-
+Aprendizados:
 Este projeto representou o primeiro contato prático com o desenvolvimento de uma landing page. Ao longo do processo, foi possível consolidar e evoluir os conhecimentos em HTML e CSS, além de dar os primeiros passos em JavaScript, com o objetivo de agregar maior interatividade e eficiência à aplicação futuramente.
 
